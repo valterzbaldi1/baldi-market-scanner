@@ -1,39 +1,39 @@
 {
   "status": "success",
-  "updated_at_utc": "2026-12-21 20:02 UTC",
-  "universe_symbols": 11706,
-  "valid_assets_analyzed": 4923,
-  "dividend_candidates": 2528,
-  "hybrid_candidates": 1233,
+  "updated_at_utc": "2026-12-22 17:47 UTC",
+  "universe_symbols": 11705,
+  "valid_assets_analyzed": 4903,
+  "dividend_candidates": 2561,
+  "hybrid_candidates": 1245,
   "failed_batches": 0,
   "top_swing_count": 50,
   "top_dividend_count": 50,
   "top_hybrid_count": 50,
   "tracked_assets": {
     "MAIN": {
-      "score_swing": 53.0,
-      "score_dividendos": 73.0,
-      "score_hibrido": 61.0,
-      "yield_12m": 7.95,
+      "score_swing": 53.2,
+      "score_dividendos": 72.4,
+      "score_hibrido": 60.9,
+      "yield_12m": 7.89,
       "asset_type": "Acao/BDC",
-      "rank_dividendos": 204
+      "rank_dividendos": 228
     },
     "O": {
-      "score_swing": 59.6,
-      "score_dividendos": 63.8,
-      "score_hibrido": 61.3,
-      "yield_12m": 5.58,
+      "score_swing": 54.9,
+      "score_dividendos": 63.0,
+      "score_hibrido": 58.1,
+      "yield_12m": 5.52,
       "asset_type": "REIT",
-      "rank_dividendos": 483
+      "rank_dividendos": 524
     },
     "JEPI": {
-      "score_swing": 53.4,
-      "score_dividendos": 77.4,
-      "score_hibrido": 63.0,
-      "yield_12m": 8.16,
+      "score_swing": 56.3,
+      "score_dividendos": 77.7,
+      "score_hibrido": 64.9,
+      "yield_12m": 8.17,
       "asset_type": "ETF",
-      "rank_dividendos": 113
+      "rank_dividendos": 120
     }
   },
-  "duration_seconds": 569.7
+  "duration_seconds": 568.6
 }
